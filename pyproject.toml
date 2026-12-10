@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webposture"
+version = "1.0.0"
+description = "Point it at every site SubdomainHunt found and get one graded line each, with findings for what actually matters: reflected CORS with credentials, Host-header injection, verbose errors, sessions without Secure / HttpOnly, missing HTTPS."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "web-security", "security-headers", "cors", "tls", "attack-surface"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/WebPosture"
+Issues = "https://github.com/BegdeBekir/WebPosture/issues"
+
+[project.scripts]
+webposture = "webposture.cli:main"
+
+[tool.setuptools]
+packages = ["webposture"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
