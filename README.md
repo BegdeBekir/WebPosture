@@ -4,6 +4,10 @@
 
 **Point it at every site SubdomainHunt found and get one graded line each, with findings for what actually matters: reflected CORS with credentials, Host-header injection, verbose errors, sessions without Secure / HttpOnly, missing HTTPS.**
 
+![WebPosture — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Large scopes have hundreds of sites; WebPosture checks them in parallel and grades each one (A–F) from its findings:
 
 * **transport** — HTTP that does not redirect to HTTPS (or has no HTTPS at all — worse with a password form), temporary

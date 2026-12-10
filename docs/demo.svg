@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1177" height="708" viewBox="0 0 1177 708" role="img" aria-label="webposture — web lab">
+<rect width="1177" height="708" rx="10" fill="#0d1117"/>
+<rect width="1177" height="30" rx="10" fill="#161b22"/><rect y="20" width="1177" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="588" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">webposture — web lab</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">webposture http://juice.lab.test:3000 http://dvwa.lab.test http://api.lab.test:5000 jenkins.lab.test leaky.lab.test --both</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">URL                          STATUS       TITLE                                            SERVER                         TLS      GRADE  ISSUES</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">---------------------------  -----------  -----------------------------------------------  -----------------------------  -------  -----  ------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">http://juice.lab.test:3000/  200          OWASP Juice Shop                                                                         B      3</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">http://dvwa.lab.test/        200          Login :: Damn Vulnerable Web Application (DVWA)  Apache/2.4.69 (Debian)                  B      3</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">http://api.lab.test:5000/    200                                                           Werkzeug/2.2.3 Python/3.11.18           A      1</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">https://jenkins.lab.test/    200          Dashboard [Jenkins]                              fakecloud Python/3.12.16       TLSv1.2  C      5</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">https://leaky.lab.test/      200          Leaky                                            fakecloud Python/3.12.16       TLSv1.2  C      5</tspan></text>
+<text x="20" y="215"><tspan fill="#484f58" font-style="italic">… 5 more row(s)</tspan></text>
+<text x="20" y="251"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET                FINDING</tspan></text>
+<text x="20" y="269"><tspan fill="#484f58">--------  --------------------  ------------------------------------------------------------------------------------------</tspan></text>
+<text x="20" y="287"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    dvwa.lab.test:80      Site is served over plain HTTP only (with a password form)</tspan></text>
+<text x="20" y="305"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    jenkins.lab.test:80   HTTP site does not redirect to HTTPS</tspan></text>
+<text x="20" y="323"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    jenkins.lab.test:443  Self-signed certificate</tspan></text>
+<text x="20" y="341"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    jenkins.lab.test:443  Certificate does not cover jenkins.lab.test</tspan></text>
+<text x="20" y="359"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    juice.lab.test:3000   Verbose error page (at decode_param (/juice-shop/node_module)</tspan></text>
+<text x="20" y="377"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    leaky.lab.test:80     HTTP site does not redirect to HTTPS</tspan></text>
+<text x="20" y="395"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    leaky.lab.test:443    Self-signed certificate</tspan></text>
+<text x="20" y="413"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    leaky.lab.test:443    Certificate does not cover leaky.lab.test</tspan></text>
+<text x="20" y="431"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       api.lab.test:5000     Site is served over plain HTTP only</tspan></text>
+<text x="20" y="449"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       dvwa.lab.test:80      Page can be framed (clickjacking)</tspan></text>
+<text x="20" y="467"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       dvwa.lab.test:80      Cookie(s) without security flags: security</tspan></text>
+<text x="20" y="485"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       jenkins.lab.test:80   Page can be framed (clickjacking)</tspan></text>
+<text x="20" y="503"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       jenkins.lab.test:443  Certificate expires in 29 day(s)</tspan></text>
+<text x="20" y="521"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       jenkins.lab.test:443  No HSTS header</tspan></text>
+<text x="20" y="539"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       jenkins.lab.test:443  Page can be framed (clickjacking)</tspan></text>
+<text x="20" y="557"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       juice.lab.test:3000   Site is served over plain HTTP only</tspan></text>
+<text x="20" y="575"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       juice.lab.test:3000   Server advertises PUT, DELETE</tspan></text>
+<text x="20" y="593"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       leaky.lab.test:80     Page can be framed (clickjacking)</tspan></text>
+<text x="20" y="611"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       leaky.lab.test:443    Certificate expires in 29 day(s)</tspan></text>
+<text x="20" y="629"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       leaky.lab.test:443    No HSTS header</tspan></text>
+<text x="20" y="647"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       leaky.lab.test:443    Page can be framed (clickjacking)</tspan></text>
+<text x="20" y="665"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      api.lab.test:5000     Software versions disclosed (Werkzeug/2.2.3 Python/3.11.18)</tspan></text>
+<text x="20" y="683"><tspan fill="#484f58" font-style="italic">… 11 more finding(s)</tspan></text>
+</g>
+</svg>
